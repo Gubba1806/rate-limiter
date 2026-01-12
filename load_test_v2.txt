@@ -1,0 +1,3 @@
+Sending 50 concurrent requests to http://localhost/check-limit-redis...
+Results: Success=5, Blocked=0, Errors=45
+FAIL: Rate limit leaking or too strict.

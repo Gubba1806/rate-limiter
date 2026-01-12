@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+pytest
+pydantic-settings
+structlog
+redis
+prometheus_client

@@ -1,0 +1,4 @@
+Sending 10 requests to http://localhost/check-limit-redis...
+Raw Results: [200, 200, 200, 200, 'SERVER_ERR: {"detail":"429: Too Many Requests (Redis)"}', 200, 'SERVER_ERR: {"detail":"429: Too Many Requests (Redis)"}', 'SERVER_ERR: {"detail":"429: Too Many Requests (Redis)"}', 'SERVER_ERR: {"detail":"429: Too Many Requests (Redis)"}', 'SERVER_ERR: {"detail":"429: Too Many Requests (Redis)"}']
+Results: Success=5, Blocked=0, Errors=5
+FAIL: Rate limit leaking or too strict.

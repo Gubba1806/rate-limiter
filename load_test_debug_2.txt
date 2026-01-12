@@ -1,0 +1,4 @@
+Sending 10 requests to http://localhost/check-limit-redis...
+Raw Results: [200, 200, 200, 200, 500, 200, 500, 500, 500, 500]
+Results: Success=5, Blocked=0, Errors=0
+FAIL: Rate limit leaking or too strict.

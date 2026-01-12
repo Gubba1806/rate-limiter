@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\agubba\.pyenv\pyenv-win\versions\3.11.9\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\agubba\OneDrive - Hexagon\Documents\projects\rate limiter
+plugins: anyio-4.10.0, langsmith-0.5.0
+collecting ... collected 3 items
+
+tests/test_limiter.py::test_initial_capacity PASSED                      [ 33%]
+tests/test_limiter.py::test_rate_limiting_logic PASSED                   [ 66%]
+tests/test_limiter.py::test_thread_safety PASSED                         [100%]
+
+============================== 3 passed in 0.27s ==============================
